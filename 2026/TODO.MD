@@ -41,6 +41,7 @@ NoC
 36. https://blog.armeet.ca/becoming-the-machine/
 37. Spring 项目整合 RabbitMq 的方法有哪些？ - bohu的回答 - 知乎 https://www.zhihu.com/question/583716850/answer/2022694264996406230
 38. SchedulingConfigurer springboot定时任务如何分配线程优化？ - 阁歌各格隔的回答 - 知乎 https://www.zhihu.com/question/5826234647/answer/2024034749782435597
+39. 检查空格有多难 - https://serce.me/posts/2026-10-30-how-hard-is-it-to-check-for-whitespace
 ------------------------------------------------------
 
 回调地狱 异常黑洞
