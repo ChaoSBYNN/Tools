@@ -45,6 +45,7 @@ NoC
 40. https://hrih.si/play/deflate-xray/
 41. https://alperenkeles.com/posts/vocab-for-testing/ 测试类型
 42. https://blog.baldassari.me/a-safer-setup-for-vibe-coding/
+43. https://www.cs.utexas.edu/~EWD/transcriptions/EWD08xx/EWD831.html
 ------------------------------------------------------
 
 回调地狱 异常黑洞
