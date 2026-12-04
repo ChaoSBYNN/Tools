@@ -44,6 +44,7 @@ NoC
 39. 检查空格有多难 - https://serce.me/posts/2026-10-30-how-hard-is-it-to-check-for-whitespace
 40. https://hrih.si/play/deflate-xray/
 41. https://alperenkeles.com/posts/vocab-for-testing/ 测试类型
+42. https://blog.baldassari.me/a-safer-setup-for-vibe-coding/
 ------------------------------------------------------
 
 回调地狱 异常黑洞
